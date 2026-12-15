@@ -1,0 +1,18 @@
+{
+  "name": "静音复位 · 东廊",
+  "short_name": "静音复位",
+  "description": "安澜颐养中心三楼东廊夜班叙事解谜（手机网页版）",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05090a",
+  "theme_color": "#05090a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
